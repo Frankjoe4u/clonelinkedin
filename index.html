@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>frankjoe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-left">
+                <a href="#" class="logo">in</a>
+                <div class="search-box">
+                    <input type="text" placeholder="Search">
+                </div>
+            </div>
+            <div class="nav-right">
+                <a href="#" class="nav-item active">
+                    <span class="icon">🏠</span>
+                    <span>Home</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="icon">👥</span>
+                    <span>My Network</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="icon">💼</span>
+                    <span>Jobs</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="icon">💬</span>
+                    <span>Messaging</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="icon">🔔</span>
+                    <span>Notifications</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="icon profile-icon">👤</span>
+                    <span>Me</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+        <!-- Left Sidebar -->
+        <aside class="sidebar-left">
+            <div class="profile-card">
+                <div class="profile-header"></div>
+                <div class="profile-info">
+                    <div class="avatar">
+                        <img src="fj.jpg" alt="Profile">
+                    </div>
+                    <h3>Franklin Agbo</h3>
+                    <p class="tagline">Software Engineer at Nextcollege</p>
+                </div>
+                <div class="profile-stats">
+                    <div class="stat-item">
+                        <span class="stat-label">Profile viewers</span>
+                        <span class="stat-value">142</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Post impressions</span>
+                        <span class="stat-value">1,249</span>
+                    </div>
+                </div>
+            </div>
+            <div class="recent-card">
+                <h4>Recent</h4>
+                <a href="#">#javascript</a>
+                <a href="#">#webdevelopment</a>
+                <a href="#">#coding</a>
+                <a href="#">#tech</a>
+            </div>
+        </aside>
+
+        <!-- Feed -->
+        <main class="feed">
+            <!-- Post Creation Box -->
+            <div class="create-post">
+                <div class="post-input">
+                    <div class="avatar small">
+                        <img src="fj.jpg" alt="Profile">
+                    </div>
+                    <input type="text" placeholder="Start a post">
+                </div>
+                <div class="post-actions">
+                    <button class="post-btn">📷 Photo</button>
+                    <button class="post-btn">🎥 Video</button>
+                    <button class="post-btn">📅 Event</button>
+                    <button class="post-btn">📝 Write article</button>
+                </div>
+            </div>
+
+            <!-- Feed Posts -->
+            <article class="post-card">
+                <div class="post-header">
+                    <div class="avatar small">
+                        <img src="mark.jpg" alt="mark">
+                    </div>
+                    <div class="post-author">
+                        <h4>Mark Chizoba</h4>
+                        <p>Co-Founder & Senior Developer at Nextcollege • 2nd</p>
+                        <p class="post-time">1h • 🌐</p>
+                    </div>
+                </div>
+                <div class="post-content">
+                    <p>We are excited to inform you that we have completed 3weeks of our free 1month class for HTML CSS Javascript,This week we are diving into Javascript basis. 🚀</p>
+                </div>
+                <div class="post-stats">
+                    <span>👍❤️ 234</span>
+                    <span>45 comments • 12 shares</span>
+                </div>
+                <div class="post-interactions">
+                    <button class="interaction-btn">👍 Like</button>
+                    <button class="interaction-btn">💬 Comment</button>
+                    <button class="interaction-btn">🔄 Repost</button>
+                    <button class="interaction-btn">📤 Send</button>
+                </div>
+            </article>
+
+            <article class="post-card">
+                <div class="post-header">
+                    <div class="avatar small">
+                        <img src="dave.jpg" alt="dave">
+                    </div>
+                    <div class="post-author">
+                        <h4>David Austin</h4>
+                        <p>Co-Founder & Senior Developer at Nextcollege • 1st</p>
+                        <p class="post-time">3h • 🌐</p>
+                    </div>
+                </div>
+                <div class="post-content">
+                    <p>Next College (NextCollege.dev) 💻</p>
+                    <div class="post-image">
+                        <div class="placeholder-img">
+                            <img src="next.png" width="400px">
+</div>
+                    </div>
+                </div>
+                <div class="post-stats">
+                    <span>👍💡 156</span>
+                    <span>28 comments • 8 shares</span>
+                </div>
+                <div class="post-interactions">
+                    <button class="interaction-btn">👍 Like</button>
+                    <button class="interaction-btn">💬 Comment</button>
+                    <button class="interaction-btn">🔄 Repost</button>
+                    <button class="interaction-btn">📤 Send</button>
+                </div>
+            </article>
+        </main>
+
+        <!-- Right Sidebar -->
+        <aside class="sidebar-right">
+            <div class="news-card">
+                <h3>LinkedIn News</h3>
+                <div class="news-item">
+                    <h5>Tech layoffs continue</h5>
+                    <p class="news-meta">2d ago • 1,234 readers</p>
+                </div>
+                <div class="news-item">
+                    <h5>AI adoption in enterprises</h5>
+                    <p class="news-meta">1d ago • 2,456 readers</p>
+                </div>
+                <div class="news-item">
+                    <h5>Remote work trends 2026</h5>
+                    <p class="news-meta">3h ago • 890 readers</p>
+                </div>
+                <div class="news-item">
+                    <h5>Startup funding roundup</h5>
+                    <p class="news-meta">5h ago • 1,567 readers</p>
+                </div>
+            </div>
+        </aside>
+    </div>
+</body>
+</html>
